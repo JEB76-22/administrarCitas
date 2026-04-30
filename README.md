@@ -18,7 +18,7 @@ Una aplicación web para gestionar citas de pacientes en una veterinaria. Permit
 
 ## 🚀 Demo en Vivo
 
-Puedes ver una demostración en vivo del proyecto [aquí](https://tu-enlace-demo.com) 
+Puedes ver una demostración en vivo del proyecto [administrarCitas](https://administrarcitas26.netlify.app/) 
 
 ## 📸 Capturas de Pantalla
 
